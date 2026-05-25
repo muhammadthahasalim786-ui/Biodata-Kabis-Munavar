@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata | Kabis Munavar</title>
+    <style>
+        :root {
+            --primary-color: #1e00ff;
+            --secondary-color: #fd290d;
+            --accent-color: #40e80d;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --bg-gradient: linear-gradient(135deg, #e0f2fe 0%, #e0e7ff 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .biodata-container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 750px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 40px 30px;
+            text-align: center;
+            color: #ffffff;
+            position: relative;
+        }
+
+        /* Container for the Profile Image */
+        .profile-image-container {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 15px;
+            border: 4px solid #ffffff;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #f0f4ff;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Keeps the photo looking perfect without stretching */
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 40px 35px;
+        }
+
+        .section-title {
+            font-size: 1.3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            border-bottom: 2px solid #eef2f3;
+            padding-bottom: 8px;
+        }
+
+        .section-title::before {
+            content: '✨';
+            margin-right: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Info Grid Layout */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px 30px;
+            margin-bottom: 35px;
+        }
+
+        @media (max-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .value {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* Special Badges / Hobbies */
+        .badges-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .badge {
+            background: #f0f4ff;
+            color: var(--secondary-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #dee5ff;
+        }
+
+        /* Footer */
+        .footer {
+            background: #f8fafc;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            border-top: 1px solid #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="biodata-container">
+        <div class="header">
+            
+            <div class="profile-image-container">
+                <img src="https://scontent.fccj9-1.fna.fbcdn.net/v/t1.15752-9/705450304_1689371988765724_2140319361994881245_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=2onyMBiXElQQ7kNvwHMOBqy&_nc_oc=AdqAp0W7kkcHIJJ6P0eSFBPrRhiuHhlG7U67RD5XyHwc5FxYV8yJlicReeWcsgncVpQ&_nc_zt=23&_nc_ht=scontent.fccj9-1.fna&_nc_ss=7baaf&oh=03_Q7cD5QETQ5mG49m1Vm9UFTmdBkUOkNV5ncnQSXPMAKq9J7y8hQ&oe=6A3BB6B4" alt="Kabis Munavar">
+            </div>
+
+            <h1>Kabis Munavar</h1>
+            <p>Class 3 Student • Explorer • Creative Mind</p>
+        </div>
+
+        <div class="content">
+            
+            <h2 class="section-title">Personal Profile</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Full Name</span>
+                    <span class="value">Kabis Munavar</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Age</span>
+                    <span class="value">7 Years Old</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Date of Birth</span>
+                    <span class="value">May 05, 2019</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Blood Group</span>
+                    <span class="value">O+ Positive</span>
+                </div>
+            </div>
+
+            <h2 class="section-title">Academic Details</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Current Grade</span>
+                    <span class="value">3rd Standard (Class 3)</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">School</span>
+                    <span class="value">Palottupalli NISLP School</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Favorite Subject</span>
+                    <span class="value">Mathematics & Environmental Studies</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Languages Known</span>
+                    <span class="value">English, Malayalam</span>
+                </div>
+            </div>
+
+            <h2 class="section-title">Interests & Talents</h2>
+            <div class="info-grid">
+                <div class="info-item" style="grid-column: span 2;">
+                    <span class="label">Hobbies & Activities</span>
+                    <div class="badges-container">
+                        <span class="badge">🎨 Drawing & Coloring</span>
+                        <span class="badge">🧩 Solving Puzzles</span>
+                        <span class="badge">⚽ Playing Football</span>
+                        <span class="badge">📚 Storytelling</span>
+                        <span class="badge">🚲 Cycling</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Family & Contact</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Guardian / Parent Name</span>
+                    <span class="value">Dr. saleem nadwi</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Ambition</span>
+                    <span class="value">To become an Astronaut / Scientist 🚀</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Official Academic & Personal Biodata Profile © 2026
+        </div>
+    </div>
+
+</body>
+</html>
